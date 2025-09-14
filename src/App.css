@@ -1,0 +1,14 @@
+/* App.css */
+.app-container {
+  /* Jangan set background di sini kalau mau pakai bg dari Tailwind */
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* Style tambahan kalau mau */
+.todo-item {
+  transition: background 0.3s ease;
+}
+.todo-item:hover {
+  background: rgba(0, 0, 0, 0.05);
+}

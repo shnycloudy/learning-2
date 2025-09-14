@@ -1,0 +1,6 @@
+@import "tailwindcss";
+/* Optional: custom global styles */
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
